@@ -18,6 +18,9 @@ Edit foreground:
 Edit background
 
     \public\bg
+Edit Exam
+
+    \public\exam
 
 all files in png format
 dimensions: 2388 x 1768px
